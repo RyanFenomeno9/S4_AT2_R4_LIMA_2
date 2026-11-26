@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+img {
+    width: 100px;
+    height: auto;
+}
+
+dt {
+    font-weight: bold;
+}
+
+/* Define largura total, bordas e fundo branco da tabela principal */
+.tabela-produtos {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #333333;
+    background-color: #ffffff;
+}
+
+/* Bordas e espaçamento interno das células */
+.tabela-produtos th,
+.tabela-produtos td {
+    border: 1px solid #333333;
+    padding: 8px;
+}
+
+/* Cor de fundo e texto para o cabeçalho da tabela */
+.tabela-produtos thead th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+/* Cor de fundo alternada para destacar linhas da tabela */
+.linha-alternada {
+    background-color: #f1f5f9;
+}
+
+/* Destaque de cor de fundo para item esgotado */
+.status-esgotado {
+    background-color: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+}
+
+/* Cor de fundo para o rodapé da tabela */
+.tabela-produtos tfoot td {
+    background-color: #e2e8f0;
+    font-weight: bold;
+}
