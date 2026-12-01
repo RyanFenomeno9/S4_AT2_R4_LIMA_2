@@ -29,19 +29,19 @@ dt {
 
 /* Cor de fundo e texto para o cabeçalho da tabela */
 .tabela-produtos thead th {
-    background-color: #1e3a8a;
+    background-color: #0044ff;
     color: #ffffff;
 }
 
 /* Cor de fundo alternada para destacar linhas da tabela */
 .linha-alternada {
-    background-color: #f1f5f9;
+    background-color: #ffffff;
 }
 
 /* Destaque de cor de fundo para item esgotado */
 .status-esgotado {
-    background-color: #fee2e2;
-    color: #991b1b;
+    background-color: #ffffff;
+    color: #ff0000;
     font-weight: bold;
 }
 
